@@ -1,0 +1,106 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Dataset cache (auto-downloaded by Tonic)
+data/
+
+# Optional disk cache for voxelized samples
+cache/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Model checkpoints (except in tracked runs/ folder)
+/*.pth
+/*.pt
+/*.ckpt
+
+# Large data files at root
+/*.tar.gz
+/*.zip
+/*.h5
+/*.hdf5
+
+# Figures at root level (use runs/ for tracked plots)
+/*.png
+/*.jpg
+/*.jpeg
+/*.pdf
+/*.svg
+
+# Keep runs/ folder structure but ignore model weights
+runs/*/*.pth
+runs/*/*.pt
+runs/*/*.ckpt
+
+# Keep these files in runs/ folder (tracked):
+# - metrics.csv
+# - confusion_matrix.png  
+# - train_loss.png
+# - val_acc.png
+# - sample_preds.png
+# - error_examples.png
+!runs/*/metrics.csv
+!runs/*/*.png
+!runs/*/*.jpg
+!runs/*/*.pdf
+
+# Sanity check output at root (track for debugging)
+!sanity_sample.png
